@@ -6,6 +6,8 @@ con filtros por año y mes, comparativas, ordenamiento y descarga en **CSV** y *
 
 ## Ejecutar
 
+Requiere Flutter 3.35 o superior (Dart 3.8+). Probado con Flutter 3.47.9 y 3.50.3.
+
 ```bash
 cd banco_datos_web
 flutter pub get
