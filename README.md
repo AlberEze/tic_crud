@@ -1,5 +1,8 @@
 # Proyecto final: Banco de datos — Tienda de conveniencia
 
+> **Versión web (Flutter):** ver [`banco_datos_web/`](banco_datos_web/README.md).
+> Abajo se describe la versión de consola en Python (`tienda.py`).
+
 Programa de consola en Python (solo librería estándar + SQLite) que simula una tienda estilo 7-Eleven
 con datos de **compras a proveedores, facturación y ventas**, y ofrece filtros y comparativas
 para apoyar la toma de decisiones.
